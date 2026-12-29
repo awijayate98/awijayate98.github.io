@@ -1,43 +1,79 @@
 // ============================================================
-// EDIT DI SINI: daftar project riset kamu.
-// Copy-paste satu objek untuk menambah project baru.
-// Field "links" boleh dikosongkan / dihapus kalau tidak ada.
+// Daftar project Ahmad Wijaya.
+// Tambah project baru dengan copy-paste satu objek di bawah.
+// Field "links" boleh dikosongkan ("") kalau belum ada.
 // ============================================================
 
 const PROJECTS = [
   {
-    title: "Low-Power MCU Logger",
+    title: "Oxymeter IoT",
     year: "2026",
     description:
-      "Sistem data logger hemat daya berbasis mikrokontroler RISC-V dengan konsumsi rata-rata di bawah 100 µA. Mencakup desain PCB, firmware, dan pengukuran daya.",
-    tags: ["Embedded", "RISC-V", "Low-Power", "PCB"],
-    links: {
-      paper: "", // link paper / laporan (opsional)
-      code: "https://github.com/USERNAME/nama-repo",
-      demo: "", // link demo / video (opsional)
-    },
-  },
-  {
-    title: "Smart Home Sensor Node",
-    year: "2025",
-    description:
-      "Node sensor IoT untuk monitoring suhu, kelembapan, dan kualitas udara dengan transmisi nirkabel dan dashboard real-time.",
-    tags: ["IoT", "Firmware", "Sensor"],
+      "Alat oximeter dengan pemantauan berbasis IoT. Mencakup firmware Arduino, dashboard website, serta desain PCB dan skematik.",
+    tags: ["IoT", "Embedded", "PCB", "Web"],
     links: {
       paper: "",
-      code: "https://github.com/USERNAME/nama-repo",
+      code: "https://github.com/awijayate98/oxymeter-IOT",
       demo: "",
     },
   },
   {
-    title: "Judul Project Riset Ketiga",
-    year: "2025",
+    title: "Monitoring Penggunaan Listrik",
+    year: "2023",
     description:
-      "Ganti dengan deskripsi singkat project kamu: masalah yang diangkat, pendekatan yang dipakai, dan hasil utamanya.",
-    tags: ["Riset", "Prototipe"],
+      "Sistem monitoring konsumsi listrik berbasis IoT dengan firmware Arduino, dashboard pemantauan, serta desain PCB dan skematik.",
+    tags: ["IoT", "Monitoring", "Arduino", "PCB"],
     links: {
       paper: "",
-      code: "",
+      code: "https://github.com/awijayate98/monitoring_penggunaan_listrik",
+      demo: "",
+    },
+  },
+  {
+    title: "Monitoring Kebocoran Arus",
+    year: "2023",
+    description:
+      "Sistem untuk memantau dan mendeteksi kebocoran arus listrik, dilengkapi firmware monitoring dan dokumentasi pengujian.",
+    tags: ["IoT", "Monitoring", "Sensor", "Energi"],
+    links: {
+      paper: "",
+      code: "https://github.com/awijayate98/monitoring-kebocoran-arus",
+      demo: "",
+    },
+  },
+  {
+    title: "Monitoring Cuaca dengan Ubidots",
+    year: "2023",
+    description:
+      "Stasiun pemantau cuaca berbasis IoT yang mengirim data sensor ke dashboard Ubidots, lengkap dengan firmware Arduino dan desain PCB.",
+    tags: ["IoT", "Cuaca", "Ubidots", "Arduino"],
+    links: {
+      paper: "",
+      code: "https://github.com/awijayate98/monitoring-cuaca-with-ubidots",
+      demo: "",
+    },
+  },
+  {
+    title: "Absensi IoT Telegram",
+    year: "2023",
+    description:
+      "Sistem absensi berbasis ESP32 dan RFID yang terintegrasi dengan database, notifikasi Telegram, serta tampilan web.",
+    tags: ["ESP32", "RFID", "IoT", "Telegram", "Web"],
+    links: {
+      paper: "",
+      code: "https://github.com/awijayate98/absen-iot-telegram",
+      demo: "",
+    },
+  },
+  {
+    title: "Conveyor Barcode Recode Database",
+    year: "2023",
+    description:
+      "Sistem conveyor pemindai barcode berbasis ESP32 yang terhubung ke database dan antarmuka web, dilengkapi desain PCB.",
+    tags: ["ESP32", "Barcode", "Database", "Web"],
+    links: {
+      paper: "",
+      code: "https://github.com/awijayate98/Conveyor-Barcode-Recode-Database",
       demo: "",
     },
   },
