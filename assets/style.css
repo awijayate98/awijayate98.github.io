@@ -439,18 +439,11 @@ a:hover {
 .portrait-initials {
   font-family: var(--display);
   font-weight: 700;
-  font-size: clamp(2.4rem, 5vw, 3.4rem);
+  font-size: clamp(1.3rem, 2.6vw, 1.85rem);
   line-height: 1;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.06em;
   color: var(--accent);
-}
-
-.portrait-note {
-  font-family: var(--mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--muted);
+  white-space: nowrap;
 }
 
 [data-theme="rose"] .ornament-butterfly {
