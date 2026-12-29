@@ -4,7 +4,7 @@ Template portofolio statis (HTML + CSS + JS, tanpa build tool) yang siap di-host
 
 ## Foto profil
 
-Taruh foto kotak (rasio 1:1, misal 600×600) di `assets/foto.jpg`. Selama file belum ada, hero otomatis menampilkan placeholder monogram `AW`. Ganti inisial di `.portrait-initials` (`index.html`) kalau perlu.
+Taruh foto kotak (rasio 1:1, misal 600×600) di `assets/foto.jpg`. Selama file belum ada, hero otomatis menampilkan emblem placeholder `assets/emblem.svg` (teknologi + kupu-kupu mekanik + mawar geometris).
 
 ## Cara edit isi
 
