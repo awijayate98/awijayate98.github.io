@@ -493,7 +493,13 @@ a:hover {
   box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
+  cursor: pointer;
   transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /* Corner bracket ala panel mecha */
@@ -579,26 +585,189 @@ a:hover {
   text-transform: uppercase;
 }
 
-.card-links {
+.card-cta {
   display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   font-family: var(--display);
   font-size: 0.84rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+  color: var(--accent);
   border-top: 1px solid var(--border);
   padding-top: 13px;
 }
 
-.card-link {
+.card-arrow {
+  transition: transform 0.18s ease;
+}
+
+.card:hover .card-arrow,
+.card:focus-visible .card-arrow {
+  transform: translateX(4px);
+}
+
+/* ---------- Modal detail project ---------- */
+body.modal-open {
+  overflow: hidden;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.modal[hidden] {
+  display: none;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 6, 8, 0.72);
+  backdrop-filter: blur(5px);
+}
+
+.modal-panel {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 700px);
+  max-height: 86vh;
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-hover);
+  padding: 34px 32px 28px;
+  animation: modal-in 0.18s ease;
+}
+
+.modal-panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 64px;
+  height: 3px;
+  background: var(--accent);
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.modal-close:hover {
+  border-color: var(--accent);
   color: var(--accent);
 }
 
-.card-link:hover {
-  text-decoration: none;
-  color: var(--accent-strong);
+.modal-tag {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+
+.modal-title {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  margin: 0 44px 12px 0;
+}
+
+.modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.modal-desc {
+  margin: 0 0 10px;
+  font-size: 0.93rem;
+}
+
+.modal-details {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.modal-details[hidden] {
+  display: none;
+}
+
+.modal-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+  margin: 0 0 22px;
+}
+
+.modal-gallery[hidden] {
+  display: none;
+}
+
+.shot {
+  margin: 0;
+  border: 1px solid var(--border);
+  background: #0b0c0e;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+}
+
+.modal-nolink {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--muted);
 }
 
 /* ---------- About ---------- */
@@ -701,6 +870,10 @@ a:hover {
 }
 
 @media (max-width: 640px) {
+  .modal-panel {
+    padding: 26px 20px 22px;
+  }
+
   .nav-links {
     gap: 14px;
   }
