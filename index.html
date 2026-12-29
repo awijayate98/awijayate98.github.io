@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="rose">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmad Wijaya — Research Portfolio</title>
+  <meta name="description" content="Portofolio project riset oleh Ahmad Wijaya (A. Wijaya)." />
+  <meta name="theme-color" content="#f1efea" id="theme-color" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="#top" class="brand">
+        <span class="brand-mark"></span>
+        A. Wijaya
+      </a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <div class="theme-switch" role="group" aria-label="Pilih tema">
+          <button type="button" data-theme-btn="rose" class="active" aria-pressed="true">Red Rose</button>
+          <button type="button" data-theme-btn="butterfly" aria-pressed="false">Black Rose</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">// Research Portfolio</p>
+        <h1>Halo, saya<br /><span class="accent">Ahmad Wijaya</span>.</h1>
+        <p class="lead">
+          Saya membangun project di bidang
+          <strong>embedded systems, elektronika, dan IoT</strong>.
+          Di sini saya mendokumentasikan eksperimen, proses belajar, dan karya.
+        </p>
+        <div class="hero-links">
+          <a class="btn btn-primary" href="#projects">Lihat Projects</a>
+          <a class="btn" href="mailto:email@kamu.com">Email</a>
+          <a class="btn" href="https://github.com/USERNAME" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <ul class="tags" aria-label="Bidang riset">
+          <li>Embedded Systems</li>
+          <li>Low-Power MCU</li>
+          <li>PCB Design</li>
+          <li>IoT</li>
+          <li>Firmware</li>
+        </ul>
+      </div>
+
+      <div class="hero-art">
+        <!-- Foto profil: taruh file di assets/foto.jpg (kotak 1:1) -->
+        <div class="portrait">
+          <div class="portrait-inner">
+            <img
+              src="assets/foto.jpg"
+              alt="Foto Ahmad Wijaya"
+              onerror="this.remove()"
+            />
+            <div class="portrait-fallback" aria-hidden="true">
+              <span class="portrait-initials">AW</span>
+              <span class="portrait-note">Ahmad Wijaya</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Emblem mawar geometris (tema Red Rose) -->
+        <svg class="ornament ornament-rose" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter">
+          <path d="M120 30 L172 76 L120 124 L68 76 Z" />
+          <path d="M120 56 L148 80 L120 106 L92 80 Z" fill="currentColor" fill-opacity="0.06" />
+          <path d="M120 80 L132 88 L120 98 L108 88 Z" fill="currentColor" fill-opacity="0.14" />
+          <path d="M68 76 L36 108 L76 140 L120 124" />
+          <path d="M172 76 L204 108 L164 140 L120 124" />
+          <path d="M76 140 L120 176 L164 140" />
+          <path d="M120 176 L120 222" />
+          <path d="M120 194 L90 180 L64 190 L88 210 L120 204" />
+          <path d="M120 208 L150 194 L176 204 L152 224 L120 218" />
+          <path d="M120 14 L120 22 M120 218 L120 226 M28 120 L36 120 M204 120 L212 120" />
+        </svg>
+
+        <!-- Emblem kupu-kupu mekanik (tema Black Rose) -->
+        <svg class="ornament ornament-butterfly" viewBox="0 0 260 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter">
+          <path d="M130 58 L78 22 L36 30 L30 72 L76 98 L130 86" fill="currentColor" fill-opacity="0.04" />
+          <path d="M130 58 L182 22 L224 30 L230 72 L184 98 L130 86" fill="currentColor" fill-opacity="0.04" />
+          <path d="M130 98 L84 112 L58 158 L88 170 L126 132" fill="currentColor" fill-opacity="0.04" />
+          <path d="M130 98 L176 112 L202 158 L172 170 L134 132" fill="currentColor" fill-opacity="0.04" />
+          <path d="M130 46 L137 100 L130 158 L123 100 Z" fill="currentColor" fill-opacity="0.08" />
+          <path d="M126 48 L102 28 L88 24" />
+          <path d="M134 48 L158 28 L172 24" />
+          <path d="M78 22 L46 56 M36 30 L76 66 M44 84 L102 76" />
+          <path d="M182 22 L214 56 M224 30 L184 66 M216 84 L158 76" />
+          <path d="M84 112 L68 138 M74 154 L112 138" />
+          <path d="M176 112 L192 138 M186 154 L148 138" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <p class="section-tag">01 // Projects</p>
+        <h2>Project Riset</h2>
+        <p class="section-desc">Kumpulan riset, prototipe, dan eksperimen yang pernah saya kerjakan.</p>
+      </div>
+      <div id="project-grid" class="grid">
+        <!-- Diisi otomatis dari assets/projects.js -->
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-head">
+        <p class="section-tag">02 // Profile</p>
+        <h2>About</h2>
+      </div>
+      <div class="about">
+        <p>
+          Tulis singkat tentang dirimu di sini: latar belakang, fokus riset,
+          tools yang biasa dipakai, dan tujuanmu.
+        </p>
+        <ul class="about-list">
+          <li><strong>Fokus</strong><span>Embedded systems, low-power design, IoT</span></li>
+          <li><strong>Tools</strong><span>KiCad, PlatformIO, C/C++, Python, Rust</span></li>
+          <li><strong>Status</strong><span>Terbuka untuk kolaborasi riset &amp; project</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ahmad Wijaya.</p>
+      <p>HTML · CSS · JS — hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="assets/projects.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>
